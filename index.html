@@ -1,290 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Triangle Solutions</title>
-  <link rel="icon" type="image/png" href="./Assets/Images/favicon.png">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
-  <!-- Impor Jquery -->
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-  <script src="./main.js"></script>
-  <!-- Meta Pixel Code -->
-  <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1771672843756534');
-  fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1771672843756534&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="The Triangle Solutions builds thoughtful websites, web apps, APIs and digital products for growing businesses.">
+  <meta name="theme-color" content="#0a0713">
+  <title>The Triangle Solutions — Digital products built to move business forward</title>
+  <link rel="icon" href="./Assets/Images/favicon.png"><link rel="stylesheet" href="style.css"><script src="main.js" defer></script>
+  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1771672843756534');fbq('track','PageView');</script>
 </head>
 <body>
-
-  <!-- Navigation Bar -->
-<section class="top-bar">
-  <nav class="navbar navbar-expand-lg modified-nav">
-    <div class="container">
-      <!-- Add a logo -->
-      <a class="" href="#home"><img src="./Assets/Images/logo-removebg-preview.png" alt="Logo" width="50"  class="nav-logo d-inline-block align-text-top"></a>
-      <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span> -->
-      <a class="navbar-brand nav-tts" href="#home">The Triangle Solutions</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item mx-3"><a class="nav-link" href="#home">Home</a></li>
-          <li class="nav-item mx-3"><a class="nav-link" href="#services">Services</a></li>
-          <!-- <li class="nav-item mx-3"><a class="nav-link" href="#pricing">Pricing</a></li> -->
-          <li class="nav-item mx-3"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
+  <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1771672843756534&amp;ev=PageView&amp;noscript=1" alt=""></noscript>
+  <a class="skip" href="#main">Skip to content</a><div class="cursor-glow" aria-hidden="true"></div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="The Triangle Solutions home"><img src="./Assets/Images/logo-removebg-preview.png" alt=""><span><b>The Triangle</b><small>Solutions</small></span></a>
+    <button class="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+    <nav id="nav"><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Work</a><a class="nav-cta" href="#contact">Start a project</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="grid-bg"></div><div class="orb"></div>
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><i></i>Design-led digital studio</p>
+        <h1 class="reveal d1">We turn bold ideas into <em>digital momentum.</em></h1>
+        <p class="lede reveal d2">Strategy, design and development for websites and applications that look sharp, feel effortless and help your business grow.</p>
+        <div class="actions reveal d3"><a class="button" href="#contact">Build with us</a><a class="plain-link" href="#work">Explore our work <span>↗</span></a></div>
+        <div class="proof reveal d3"><div><b>01</b><span>Clarity first</span></div><div><b>02</b><span>Built to scale</span></div><div><b>03</b><span>Made for people</span></div></div>
       </div>
-    </div>
-  </nav>
-</section>
-
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <img src="./Assets//Images/logo-removebg-preview.png" alt="Logo" class="logo-big" data-aos="fade-up" data-aos-delay="100">
-    <div class="container" data-aos="fade-up">
-      <h1 class="display-4 fw-bold">The Triangle Solutions</h1>
-      <p class="lead">Crafting sleek websites and powerful web applications</p>
-      <a href="#contact" class="btn btn-light btn-lg mt-4">Let's Build Something</a>
-    </div>
-  </section>
-
-  <!-- Services Section -->
-  <section class="services" id="services">
-    <div class="container text-center">
-      <h2 class="mb-5" data-aos="fade-up">What We Do</h2>
-      <div class="row g-4">
-        <div class="col-md-3 col-6" data-aos="zoom-in">
-          <div class="service-icon mb-3">💻</div>
-          <h5>Website Development</h5>
-          <!-- <p>We build modern websites that look great, load fast, and work well on all devices.</p> -->
-        </div>
-        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="100">
-          <div class="service-icon mb-3">⚙️</div>
-          <h5>Web Applications</h5>
-          <!-- <p>Need a tool or dashboard online? We create custom web apps that are easy to use and grow with your needs.</p> -->
-        </div>
-        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
-          <div class="service-icon mb-3">🔌</div>
-          <h5>API Development</h5>
-          <!-- <p>We build the behind-the-scenes tech that helps different systems talk to each other smoothly.</p> -->
-        </div>  
-        <div class="col-md-3 col-6" data-aos="zoom-in" data-aos-delay="200">
-          <div class="service-icon mb-3">📱</div>
-          <h5>App Development</h5>
-          <!-- <p>Coming Soon...</p> -->
-        </div>      
+      <div class="hero-visual reveal d2">
+        <div class="mockup tilt">
+          <div class="mock-top"><span><i></i> Project online</span><b>•••</b></div>
+          <div class="mock-body"><p>Digital experience<strong>Built around<br>your ambition.</strong></p><i class="shape a"></i><i class="shape b"></i><i class="shape c"></i><span class="metric m1">Experience<b>Simple</b></span><span class="metric m2">Performance<b>Fast</b></span></div>
+        </div><span class="bubble one">Web</span><span class="bubble two">Apps</span><span class="bubble three">APIs</span>
       </div>
-    </div>
-  </section>
+    </section>
+    <div class="marquee"><div><span>Web development</span><i></i><span>Product design</span><i></i><span>Web applications</span><i></i><span>API development</span><i></i><span>Mobile experiences</span><i></i><span>Web development</span><i></i><span>Product design</span><i></i><span>Web applications</span><i></i><span>API development</span><i></i><span>Mobile experiences</span></div></div>
 
-  
-  <section class="why-website my-4" id="why-website">
-    <h2 class="text-center mb-5" data-aos="fade-up">Why do you need a website?</h2>
-    <div class="container">
-      <div class="row">
-        <div class="col-md-4 col-6" data-aos="flip-right" data-aos-delay="200">
-          <img src="./Assets/Images/vacation enjoy.jpg" class="vacation-img" alt="Image showing person on vacation">
-        </div>
-        <div class="col-md-8 col-6 d-flex justify-content-center  flex-column" data-aos="flip-left" data-aos-delay="200">
-          <h3 class="monday">This could be you on a <span class="highlight">Monday!!</span></h3>
-          <p class="mt-3">Enjoy your vacation while your website is working for you taking the orders.</p>
-        </div>
+    <section class="section services" id="services">
+      <div class="section-head reveal"><p class="eyebrow"><i></i>What we do</p><h2>Everything your digital product needs. <em>Nothing it doesn’t.</em></h2><p>Clear thinking, strong visual design and dependable engineering in one focused team.</p></div>
+      <div class="service-grid">
+        <article class="service-card featured reveal tilt"><Icon><svg viewBox="0 0 24 24"><path d="M4 5.5h16v13H4zM4 9h16M8 7h.01M11 7h.01"/></svg></Icon><small>01</small><h3>Websites that earn attention</h3><p>Fast, responsive and distinctive websites designed to turn visits into meaningful action.</p><ul><li>Business websites</li><li>Landing pages</li><li>E-commerce</li></ul><a href="#contact">Discuss your website <span>↗</span></a></article>
+        <article class="service-card reveal tilt"><Icon><svg viewBox="0 0 24 24"><path d="M8 4h8a2 2 0 012 2v12a2 2 0 01-2 2H8a2 2 0 01-2-2V6a2 2 0 012-2zM9 8h6M9 12h6M9 16h3"/></svg></Icon><small>02</small><h3>Web applications that simplify work</h3><p>Purpose-built tools, portals and dashboards that make complex workflows feel natural.</p><a href="#contact">Plan your application <span>↗</span></a></article>
+        <article class="service-card reveal tilt"><Icon><svg viewBox="0 0 24 24"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M14 5l-4 14"/></svg></Icon><small>03</small><h3>APIs that keep systems connected</h3><p>Reliable integrations and backend services that help your technology work as one.</p><a href="#contact">Connect your systems <span>↗</span></a></article>
+        <article class="service-card reveal tilt"><Icon><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 6h4M11 18h2"/></svg></Icon><small>04</small><h3>Mobile experiences built for real life</h3><p>Clear, useful and polished mobile products designed around the way people actually behave.</p><a href="#contact">Shape your app <span>↗</span></a></article>
       </div>
-      <div class="row my-4">
-        <div class="col-md-8 col-6 d-flex justify-content-center flex-column" data-aos="flip-left" data-aos-delay="200">
-          <h3 class="world-head">World is in your hands.</h3>
-          <p class="mt-3 world-para">A website enables global presence and builds trust among customers.</p>
-        </div>
-        <div class="col-md-4 col-6" data-aos="flip-left" data-aos-delay="200">
-          <img src="./Assets/Images/world in hands.jpg" class="vacation-img" alt="Image showing globe in hand">
-        </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="process-intro reveal"><p class="eyebrow"><i></i>How we work</p><h2>A clear path from <em>“what if?”</em> to launch.</h2><p>No mystery and no bloated process. Just close collaboration, useful decisions and visible progress.</p></div>
+      <div class="steps"><article class="reveal"><b>01</b><div><h3>Discover</h3><p>We learn your business, audience, goals and the real problem worth solving.</p></div></article><article class="reveal"><b>02</b><div><h3>Define</h3><p>We shape the scope, journey, content and a practical plan for delivery.</p></div></article><article class="reveal"><b>03</b><div><h3>Design & build</h3><p>We create a polished, responsive product and refine it together.</p></div></article><article class="reveal"><b>04</b><div><h3>Launch & grow</h3><p>We test, launch and give you a foundation that evolves with your business.</p></div></article></div>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="work-head reveal"><div><p class="eyebrow"><i></i>Selected work</p><h2>Built for businesses with <em>somewhere to go.</em></h2></div><p>Digital experiences shaped around real brands, real customers and real business needs.</p></div>
+      <div class="work-grid">
+        <a class="project wide reveal" href="https://bkdiagnostic.com" target="_blank" rel="noopener"><div class="project-art blue"><div class="browser"><i></i><i></i><i></i><img src="./Assets/Images/bk_logo.png" alt="B.K. Diagnostic Center logo"></div><span>↗</span></div><div class="project-meta"><div><small>Healthcare · Website</small><h3>B.K. Diagnostic Center</h3></div><p>Clear, credible access to diagnostic services.</p></div></a>
+        <a class="project reveal" href="https://mamtasoapworks.com" target="_blank" rel="noopener"><div class="project-art gold"><div class="browser"><i></i><i></i><i></i><img src="./Assets/Images/mamta_soap_logo.png" alt="Mamta Soap Works logo"></div><span>↗</span></div><div class="project-meta"><div><small>FMCG · Website</small><h3>Mamta Soap Works</h3></div><p>A digital home for a growing product business.</p></div></a>
+        <a class="project reveal" href="https://rajuenterprise.in" target="_blank" rel="noopener"><div class="project-art mint"><div class="browser"><i></i><i></i><i></i><img src="./Assets/Images/raju_logo.png" alt="Raju Enterprises logo"></div><span>↗</span></div><div class="project-meta"><div><small>Business · Website</small><h3>Raju Enterprises</h3></div><p>A focused presence built for discoverability.</p></div></a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Pricing Section -->
-  <!-- <section class="pricing bg-light" id="pricing">
-    <div class="container text-center">
-      <h2 class="mb-5" data-aos="fade-up">Pricing</h2>
-      <div class="row g-4">
-        <div class="col-md-4" data-aos="flip-left">
-          <div class="pricing-card p-4">
-            <h4>Starter Site</h4>
-            <p class="display-6">₹25,000</p>
-            <ul class="list-unstyled">
-              <li>✔️ 1-3 Pages</li>
-              <li>✔️ Responsive Design</li>
-              <li>✔️ Contact Form</li>
-              <li>✔️ 1 Week Delivery</li>
-            </ul>
-            <a href="#contact" class="btn btn-outline-primary mt-3">Get Started</a>
-          </div>
-        </div>
-        <div class="col-md-4" data-aos="flip-up" data-aos-delay="100">
-          <div class="pricing-card p-4 border-primary border-2">
-            <h4>Business Site</h4>
-            <p class="display-6">₹35,000</p>
-            <ul class="list-unstyled">
-              <li>✔️ 5-8 Pages</li>
-              <li>✔️ Custom Features</li>
-              <li>✔️ SEO Ready</li>
-              <li>✔️ 2 Week Delivery</li>
-            </ul>
-            <a href="#contact" class="btn btn-primary mt-3">Most Popular</a>
-          </div>
-        </div>
-        <div class="col-md-4" data-aos="flip-right" data-aos-delay="200">
-          <div class="pricing-card p-4">
-            <h4>Web App</h4>
-            <p class="display-6">From ₹45,000</p>
-            <ul class="list-unstyled">
-              <li>✔️ Dynamic Features</li>
-              <li>✔️ Backend Integration</li>
-              <li>✔️ Scalable Architecture</li>
-              <li>✔️ Custom Dashboard</li>
-            </ul>
-            <a href="#contact" class="btn btn-outline-primary mt-3">Let's Talk</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section> -->
+    <section class="section impact"><div class="impact-img reveal"><img src="./Assets/Images/vacation enjoy.jpg" alt="A person relaxing outdoors"><span>Your digital presence stays on—even when you switch off.</span></div><div class="impact-copy reveal"><p class="eyebrow"><i></i>Why it matters</p><h2>Make your business easier to <em>find, trust and choose.</em></h2><p>A strong digital product works around the clock, creates confidence and gives your business room to reach beyond geography.</p><ul><li><b>Always available</b>Be ready when your customers are.</li><li><b>Built for trust</b>Present your business with clarity.</li><li><b>Ready to grow</b>Reach new audiences without friction.</li></ul></div></section>
 
-  <section class="our-projects mt-4">
-    <div class="container py-3">
-      <h2 class="our-head mt-4 mb-4">Our Projects</h2>
-      <div class="row">
-      <div class="col-6 col-md-3 d-flex flex-column" data-aos="flip-up">
-        <a href="https://bkdiagnostic.com" class="thumb-link" target="_blank" rel="noopener noreferrer">
-          <img src="./Assets/Images/bk_logo.png" class="thumbnail" alt="BK Diagnostic Thumbnail">
-          <p class="thumb-para">B.K. Diagnostic Center</p> 
-        </a>
-      </div>
-      <div class="col-6 col-md-3 d-flex flex-column" data-aos="flip-up">
-        <a href="https://mamtasoapworks.com" class="thumb-link" target="_blank" rel="noopener noreferrer">
-          <img src="./Assets/Images/mamta_soap_logo.png" class="thumbnail" alt="Mamta Soap Thumbnail">
-          <p class="thumb-para">Mamta Soap Center</p> 
-        </a>
-      </div>
-      <div class="col-6 col-md-3 d-flex flex-column" data-aos="flip-up">
-        <a href="https://rajuenterprise.in" class="thumb-link" target="_blank" rel="noopener noreferrer">
-          <div class="d-flex justify-content-center">
-          <img src="./Assets/Images/raju_logo.png" class="thumbnail" alt="Raju Enterprises Thumbnail">
-          </div>
-          <p class="thumb-para">Raju Enterprises</p> 
-        </a>
-      </div>
-      <div class="col-6 col-md-3 d-flex flex-column" data-aos="flip-up">
-        <img src="./Assets/Images/trendy_logo.png" class="thumbnail" alt="Trendy Look Thumbnail">
-        <p class="thumb-para">Trendy Look (Coming Soon)</p> 
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="offer">
-    <h2 class="lto py-4" data-aos="fade-up">LIMITED TIME OFFER</h2>
-    <div class="container">
-      <div class="row">
-        <div class="col-6 col-md-6" data-aos="zoom-in-left">
-          <p class="btwn-para">We are offering </p>
-          <p class="flat">FLAT 20% OFF </p>
-          <p class="btwn-para">on websites for a limited time only.</p>
-          <div class="d-flex justify-content-end">
-            <a class="btn btn-light register-btn" href="#contact" >Register Now!!</a>
-          </div>
-        </div>
-        <div class="col-6 col-md-6 d-flex justify-content-center" data-aos="zoom-in-right">
-          <img src="./Assets/Images/shocking.png" class="shock-img" alt="Girl Shocked at offer">
-        </div>
-      </div>
-    </div>
-    
-  </section>
-
-  <section class="contact-form">
-    <div class="container text-center mt-4">
-      <div class="contact" id="contact" data-aos="zoom-out"></div>
-      <h2 class="mb-5 work mt-3" data-aos="fade-up">Let's Work Together</h2>
-    
-      <!-- Validate form using JS -->
-      <form action="#" method="POST"
-        class="row justify-content-center" data-aos="fade-up" data-aos-delay="200" id="myForm">
-
-        <!-- Disable spam (honeypot field) -->
-        <input type="hidden" name="_captcha" value="false">
-        <!-- Optional: Redirect after submission -->
-        <input type="hidden" name="_next" value="https://yourdomain.com/thank-you.html">
-
-        <div class="col-md-7 my-2">
-          <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" >
-          
-        </div>
-        <div class="col-md-7 my-2">
-          <input type="email" name="email" id="email" class="form-control" placeholder="Your Email" >
-        </div>
-        <div class="col-md-7 my-2">
-          <input type="number" id="phone" name="phone" class="form-control" placeholder="Your Phone Number" >
-        </div>
-        <!-- Create dropdown to input starter site, business site, web app  -->
-        <!-- <div class="col-md-7 my-2">
-          <select name="service" id="service" class="form-select" aria-label="Default select example" required>
-            <option value="" selected>Select Service</option>
-            <option value="starter">Starter Site</option>
-            <option value="business">Business Site</option>
-            <option value="webapp">Web App</option>
-            <option value="not_sure">Not Sure</option>
-          </select>
-
-        </div> -->
-        <div class="col-md-7 my-2">
-          <textarea name="message" id="message" class="form-control" rows="4" placeholder="Your Message" ></textarea>
-        </div>
-        <!-- Create a own modal for sucess message -->
-        <div id="success" class="mt-2 col-md-7 alert alert-success ">
-          <strong>Success!</strong> Your message has been sent successfully. We will get back to you soon.
-        </div>
-
-
-        <div id="allError" class="mt-2 col-md-7 alert alert-danger "></div>
-        <div class="col-12 my-5">
-          <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
-        </div>
-      </form>
-    </div>
-  </section>
-  <!-- Footer -->
-  <footer>
-    <!-- make year dynamic using js -->
-    <img src="./Assets/Images/logo-removebg-preview.png" alt="Logo"  class="logo-big" data-aos="fade-up" data-aos-delay="100">
-    <p>&copy; <span id="year"></span> The Triangle Solutions</p>
-    <p>+91 73876 64702</p>
-
-  </footer>
-
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <script>
-    AOS.init({ duration: 1000, once: true });
-  </script>
-
-  </body>
+    <section class="contact" id="contact">
+      <div class="contact-intro reveal"><p class="eyebrow"><i></i>Start something good</p><h2>Have an idea in mind? <em>Let’s make it real.</em></h2><p>Tell us what you’re planning. We’ll get back to you with a clear next step.</p><div class="contact-links"><a href="tel:+917666215314"><small>Call us</small>+91 76662 15314</a><a href="mailto:thetrianglesolutions1@gmail.com"><small>Email us</small>thetrianglesolutions1@gmail.com</a></div><div class="offer"><b>20% off</b> Limited-time website offer</div></div>
+      <form id="myForm" class="reveal" novalidate><label>Your name<input name="name" autocomplete="name" placeholder="What should we call you?" required></label><div class="split"><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@company.com" required></label><label>Phone number<input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" required></label></div><label>What do you need?<select name="service" required><option value="">Select a service</option><option>Business website</option><option>Web application</option><option>API development</option><option>Mobile application</option><option>Not sure yet</option></select></label><label>Tell us about the project<textarea name="message" rows="4" placeholder="Your goal, context and timeline…" required></textarea></label><input type="hidden" name="_captcha" value="false"><div class="status" role="status" aria-live="polite"></div><button class="button" type="submit"><span>Send project enquiry</span> ↗</button><small class="note">No spam. Just a thoughtful reply about your project.</small></form>
+    </section>
+  </main>
+  <footer><div class="footer-brand"><img src="./Assets/Images/logo-removebg-preview.png" alt=""><span><b>The Triangle Solutions</b><small>Digital experiences, thoughtfully built.</small></span></div><nav><a href="#services">Services</a><a href="#process">Process</a><a href="#work">Work</a><a href="#contact">Contact</a></nav><p>© <span id="year"></span> The Triangle Solutions.</p><a class="top" href="#home" aria-label="Back to top">↑</a></footer>
+</body>
 </html>
